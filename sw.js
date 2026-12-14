@@ -2,7 +2,7 @@
 // SERVICE WORKER - CACHE-FIRST PER USO 100% OFFLINE (TABLET, BOOX, SMARTPHONE)
 // =============================================================================
 
-const CACHE_NAME = 'dnd-zelota-v3.5.6';
+const CACHE_NAME = 'zelota-5e-v3.5.7';
 
 const ASSETS_TO_CACHE = [
   './',

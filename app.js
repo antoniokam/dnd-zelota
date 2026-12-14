@@ -1,5 +1,5 @@
 // =============================================================================
-// D&D 5E COMPANION & CHARACTER BUILDER - UNIFIED CONTROLLER
+// 5E COMPANION & CHARACTER BUILDER - UNIFIED CONTROLLER
 // Gestione Completa Scheda Ufficiale 3 Pagine, Wizard, Compendio, Auto-save ed E-Ink
 // =============================================================================
 
@@ -605,7 +605,7 @@ const App = {
 
   
   // ---------------------------------------------------------------------------
-  // TRACCIATORE SLOT INCANTESIMI (D&D 5E) - LIVELLI 1-9
+  // TRACCIATORE SLOT INCANTESIMI (5E) - LIVELLI 1-9
   // ---------------------------------------------------------------------------
   renderSpellSlots() {
     const grid = document.getElementById("spell-slots-tracker-grid");
@@ -1088,7 +1088,7 @@ const App = {
               this.activeCharId = DND_ENGINE.saveCharacter(data);
               alert("Scheda caricata con successo!");
             } catch(err) {
-              alert("File JSON non valido o non riconosciuto come scheda di D&D.");
+              alert("File JSON non valido o non riconosciuto come scheda 5E.");
             }
           };
           reader.readAsText(file);
@@ -1566,7 +1566,7 @@ const App = {
         statusBox.innerHTML = `<strong>✓ Requisiti Multiclasse Soddisfatti:</strong> Le caratteristiche soddisfano le regole ufficiali per ${this.wizard.classId.toUpperCase()} e ${this.wizard.multiclass.classId.toUpperCase()}.`;
       } else {
         statusBox.className = "p-2.5 rounded-lg border border-amber-600 bg-amber-50 text-amber-950 text-xs";
-        statusBox.innerHTML = `<strong>⚠️ Avviso Requisiti Minimi (PHB p. 163):</strong><br>${prereqCheck.warnings.join('<br>')}`;
+        statusBox.innerHTML = `<strong>⚠️ Avviso Requisiti Minimi Multiclasse (5E):</strong><br>${prereqCheck.warnings.join('<br>')}`;
       }
     }
 
@@ -1920,7 +1920,7 @@ const App = {
         items.push({
           type: "Talento",
           title: f.name,
-          badge: f.source || "PHB",
+          badge: f.source || "Base",
           desc: `${f.prerequisite ? `Prerequisito: ${f.prerequisite}\n\n` : ''}${f.desc}`
         });
       });
@@ -1984,8 +1984,8 @@ const App = {
     if (filter === "all" || filter === "multiclass") {
       items.push({
         type: "Multiclasse",
-        title: "Regole Generali Multiclasse (PHB Cap. 6)",
-        badge: "Regola Ufficiale",
+        title: "Regole Generali Multiclasse (5E)",
+        badge: "Regola 5E",
         desc: `Il multiclassamento consente di avanzare di livello in classi diverse ad ogni aumento di livello.\n\n• Requisiti di Caratteristica: Per qualificarsi per una nuova classe o per uscire dalla classe attuale, devi avere almeno 13 nel punteggio primario di entrambe le classi!\n• Punti Ferita & Dadi Vita: Guadagni il dado vita della classe in cui sali di livello. Al 1° livello del personaggio prendi il dado massimo; per tutti i livelli successivi (inclusi quelli di una nuova classe) tiri o prendi la media.\n• Bonus di Competenza: È basato sempre sul LIVELLO TOTALE del personaggio, non su quello della singola classe!\n• Attacco Extra: Non si cumula. Ottenere Attacco Extra da due classi diverse non conferisce 3 attacchi.`
       });
 
@@ -1998,7 +1998,7 @@ const App = {
       items.push({
         type: "Multiclasse",
         title: "Tabella Requisiti Minimi di Caratteristica",
-        badge: "Requisiti PHB",
+        badge: "Requisiti 5E",
         desc: `Punteggio minimo di 13 richiesto sia per la classe corrente che per la nuova classe:\n\n${prereqsList}`
       });
 
@@ -2011,7 +2011,7 @@ const App = {
       items.push({
         type: "Multiclasse",
         title: "Competenze Acquisite al Multiclassare",
-        badge: "Competenze PHB",
+        badge: "Competenze 5E",
         desc: `Quando acquisisci il tuo primo livello in una classe successiva alla prima, ottieni SOLO le seguenti competenze:\n\n${profsList}`
       });
 

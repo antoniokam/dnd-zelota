@@ -1,9 +1,9 @@
 /* ==========================================================================
-   D&D 5E COMPANION & CHARACTER BUILDER - PROFESSIONAL CORE CSS
+   5E COMPANION & CHARACTER BUILDER - PROFESSIONAL CORE CSS
    Compatibile con Tailwind, Mobile First, Tablet ed E-Ink Boox
    ========================================================================== */
 
-/* Font D&D con fallback eleganti di sistema se offline */
+/* Font 5E con fallback eleganti di sistema se offline */
 .font-dnd-title {
   font-family: 'Cinzel', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
 }
@@ -21,7 +21,7 @@ body {
   color: #1e1915;
 }
 
-/* Foglio stile pergamena D&D */
+/* Foglio stile pergamena 5E */
 .parchment {
   background: #fbf7ee;
   background-image: 
@@ -30,7 +30,7 @@ body {
   box-shadow: 0 10px 35px -5px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(120, 95, 60, 0.4);
 }
 
-/* Riquadri con contorni D&D standard */
+/* Riquadri con contorni 5E standard */
 .dnd-box {
   border: 1.5px solid #4a3e35;
   border-radius: 8px;
@@ -84,7 +84,7 @@ body {
   font-weight: 700;
 }
 
-/* Checkbox circolare D&D */
+/* Checkbox circolare 5E */
 .dnd-circle-check {
   appearance: none;
   -webkit-appearance: none;

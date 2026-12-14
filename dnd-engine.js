@@ -1,5 +1,5 @@
 // =============================================================================
-// D&D 5e RULE ENGINE & MULTICLASSING LOGIC
+// 5E RULE ENGINE & MULTICLASSING LOGIC
 // Compatibile con Scheda a 3 Pagine, PWA, Auto-save e Multiclasse ufficiale
 // =============================================================================
 
@@ -79,7 +79,7 @@ const DND_ENGINE = {
     return baseAC;
   },
 
-  // Validazione Requisiti Minimi Multiclasse (PHB Cap. 6)
+  // Validazione Requisiti Minimi Multiclasse (Regole 5E)
   checkMulticlassPrereqs(primaryClassId, secondaryClassId, stats) {
     const data = this.getData();
     const prereqs = data?.multiclass?.prerequisites || {};
@@ -521,7 +521,7 @@ const DND_ENGINE = {
       };
     }
 
-    // 3. Riconoscimento classi note D&D 5e (Italiano ed Inglese)
+    // 3. Riconoscimento classi note 5E (Italiano ed Inglese)
     const knownClasses = [
       "Barbaro", "Barbarian",
       "Bardo", "Bard",
@@ -567,7 +567,7 @@ const DND_ENGINE = {
     };
   },
 
-  // Calcolo Slot Incantesimi (D&D 5e) per tutte le 13 classi
+  // Calcolo Slot Incantesimi (5E) per tutte le 13 classi
   calculateSpellSlots(className, level) {
     const cls = (className || "").toLowerCase();
     const lvl = Math.max(1, Math.min(20, parseInt(level, 10) || 1));
@@ -858,7 +858,7 @@ const DND_ENGINE = {
   },
 
   // ---------------------------------------------------------------------------
-  // MOTORE TIRADADI D&D 5E & LICENZA PRO (GATED CON CODICE)
+  // MOTORE TIRADADI 5E & LICENZA PRO (GATED CON CODICE)
   // ---------------------------------------------------------------------------
   PRO_STORAGE_KEY: "dnd_zelota_pro_unlocked",
   VALID_PRO_CODES: ["ZELOTA-PRO-2026", "CANONICO-PRO", "DND5E-PRO-OFFLINE", "ZELOTA5E"],

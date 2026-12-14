@@ -1,6 +1,6 @@
-# D&D 5e Zelota Companion & Character Builder
+# Zelota 5E Companion & Character Builder
 
-Suite completa D&D 5e (Manuale del Giocatore PHB + Guida di Xanathar + Guida di Tasha) progettata per **Smartphone**, **Tablet** e schermi **E-Ink Onyx BOOX**.
+Suite completa per giochi di ruolo 5ª Edizione progettata per **Smartphone**, **Tablet** e schermi **E-Ink Onyx BOOX**.
 
 ---
 
@@ -12,8 +12,8 @@ Suite completa D&D 5e (Manuale del Giocatore PHB + Guida di Xanathar + Guida di 
    - Pagina 3: Poteri dello Zelota (*Furia Divina*, *Guerriero degli Dei*, *Presenza Fanatica*, *Presenza Zelota*).
 2. **Creatore Guidato di Personaggi (Wizard Passo-Passo)**:
    - Scelta di tutte le 12 classi base (Barbaro, Guerriero, Paladino, Ladro, Chierico, Mago, Bardo, Druido, Monaco, Ranger, Stregone, Warlock).
-   - Sottoclassi ufficiali da PHB, Xanathar e Tasha (incluso il Cammino dello Zelota).
-   - Razze e Lineaggio Personalizzato di Tasha con flessibilità punteggi (+2 / +1).
+   - Sottoclassi 5E (Base ed Espansioni, incluso il Cammino dello Zelota).
+   - Razze e Lineaggio Personalizzato con flessibilità punteggi opzionale (+2 / +1).
    - Generazione automatica di modificatori, CA, PF, tiri salvezza e competenze.
    - Travaso immediato nella scheda a 3 pagine con un click.
 3. **Compendio & Ricerca Istantanea Offline**:

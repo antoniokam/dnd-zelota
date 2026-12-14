@@ -1,5 +1,5 @@
 // =============================================================================
-// D&D 5e ITALIAN MASTER COMPENDIUM (PHB + XANATHAR + TASHA + MULTICLASSE)
+// COMPENDIO 5E ITALIANO (REGOLE BASE + ESPANSIONI + MULTICLASSE)
 // Compendio Completo 100% Offline: 364 Incantesimi, 13 Classi, 51 Sottoclassi, 19 Talenti, 23 Razze
 // =============================================================================
 
@@ -573,8 +573,8 @@ const DND_DATA = {
   "races": [
     {
       "id": "custom_lineage",
-      "name": "Lineaggio Personalizzato (Tasha)",
-      "source": "TCoE",
+      "name": "Lineaggio Personalizzato",
+      "source": "Espansione II",
       "size": "Media o Piccola",
       "speed": 9,
       "asi": {
@@ -602,7 +602,7 @@ const DND_DATA = {
     {
       "id": "human_standard",
       "name": "Umano (Standard)",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -627,7 +627,7 @@ const DND_DATA = {
     {
       "id": "human_variant",
       "name": "Umano (Variante)",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -655,7 +655,7 @@ const DND_DATA = {
     {
       "id": "dwarf_hill",
       "name": "Nano delle Colline",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 7.5,
       "asi": {
@@ -688,7 +688,7 @@ const DND_DATA = {
     {
       "id": "dwarf_mountain",
       "name": "Nano delle Montagne",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 7.5,
       "asi": {
@@ -717,7 +717,7 @@ const DND_DATA = {
     {
       "id": "elf_high",
       "name": "Alto Elfo",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -751,7 +751,7 @@ const DND_DATA = {
     {
       "id": "elf_wood",
       "name": "Elfo dei Boschi",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 10.5,
       "asi": {
@@ -784,7 +784,7 @@ const DND_DATA = {
     {
       "id": "elf_drow",
       "name": "Elfo Scuro (Drow)",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -814,7 +814,7 @@ const DND_DATA = {
     {
       "id": "half_orc",
       "name": "Mezzorco",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -847,7 +847,7 @@ const DND_DATA = {
     {
       "id": "half_elf",
       "name": "Mezzelfo",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -877,7 +877,7 @@ const DND_DATA = {
     {
       "id": "dragonborn",
       "name": "Dragonide",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -906,7 +906,7 @@ const DND_DATA = {
     {
       "id": "tiefling",
       "name": "Tiefling",
-      "source": "PHB",
+      "source": "Base",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -935,7 +935,7 @@ const DND_DATA = {
     {
       "id": "halfling_lightfoot",
       "name": "Halfling Piedelesto",
-      "source": "PHB",
+      "source": "Base",
       "size": "Piccola",
       "speed": 7.5,
       "asi": {
@@ -964,7 +964,7 @@ const DND_DATA = {
     {
       "id": "gnome_rock",
       "name": "Gnomo delle Rocce",
-      "source": "PHB",
+      "source": "Base",
       "size": "Piccola",
       "speed": 7.5,
       "asi": {
@@ -993,7 +993,7 @@ const DND_DATA = {
     {
       "id": "aasimar",
       "name": "Aasimar (Protettore / Caduto)",
-      "source": "VGtM / MPMM",
+      "source": "Espansione Extra",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -1026,7 +1026,7 @@ const DND_DATA = {
     {
       "id": "goliath",
       "name": "Golia",
-      "source": "VGtM / MPMM",
+      "source": "Espansione Extra",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -1055,7 +1055,7 @@ const DND_DATA = {
     {
       "id": "halfling_stout",
       "name": "Halfling Tozzo (Stout)",
-      "source": "PHB",
+      "source": "Base",
       "size": "Piccola",
       "speed": 7.5,
       "asi": {
@@ -1080,7 +1080,7 @@ const DND_DATA = {
     {
       "id": "gnome_forest",
       "name": "Gnomo delle Foreste",
-      "source": "PHB",
+      "source": "Base",
       "size": "Piccola",
       "speed": 7.5,
       "asi": {
@@ -1109,7 +1109,7 @@ const DND_DATA = {
     {
       "id": "tabaxi",
       "name": "Tabaxi (Uomo-Gatto)",
-      "source": "MPMM",
+      "source": "Espansione Extra",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -1138,7 +1138,7 @@ const DND_DATA = {
     {
       "id": "kenku",
       "name": "Kenku",
-      "source": "MPMM",
+      "source": "Espansione Extra",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -1163,7 +1163,7 @@ const DND_DATA = {
     {
       "id": "firbolg",
       "name": "Firbolg",
-      "source": "MPMM",
+      "source": "Espansione Extra",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -1193,7 +1193,7 @@ const DND_DATA = {
     {
       "id": "changeling",
       "name": "Cangiante (Changeling)",
-      "source": "MPMM",
+      "source": "Espansione Extra",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -1218,7 +1218,7 @@ const DND_DATA = {
     {
       "id": "warforged",
       "name": "Forgiato (Warforged)",
-      "source": "ERLW",
+      "source": "Espansione Extra",
       "size": "Media",
       "speed": 9,
       "asi": {
@@ -1249,133 +1249,133 @@ const DND_DATA = {
     {
       "id": "great_weapon_master",
       "name": "Maestro delle Armi Possenti (Great Weapon Master)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Quando metti a segno un colpo critico o riduci un nemico a 0 PF con un'arma da mischia, puoi compiere un attacco con arma da mischia extra come azione bonus. Prima di effettuare un attacco con un'arma pesante in cui sei competente, puoi scegliere di subire -5 al tiro per colpire per aggiungere +10 AI DANNI!"
     },
     {
       "id": "polearm_master",
       "name": "Maestro d'Armi con Asta (Polearm Master)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Quando attacchi con alabarda, picca, bastone o lancia, puoi compiere un attacco con l'estremità opposta come azione bonus (danno 1d4 contundente). Inoltre, le creature provocano un tuo attacco di opportunità quando ENTRANO nella tua portata!"
     },
     {
       "id": "sentinel",
       "name": "Sentinella (Sentinel)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Quando colpisci una creatura con un attacco di opportunità, la sua velocità scende a 0 per il resto del turno. Le creature provocano attacchi di opportunità anche se usano l'azione di Disimpegno. Quando un nemico entro 1,5m attacca un alleato, puoi usare la tua reazione per compiere un attacco contro quel nemico!"
     },
     {
       "id": "sharpshooter",
       "name": "Tiratore Scelto (Sharpshooter)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Attaccare a gittata lunga non ti impone svantaggio. I tuoi attacchi a distanza con armi ignorano la mezza copertura e i tre quarti di copertura. Puoi scegliere di subire -5 al tiro per colpire a distanza per aggiungere +10 AI DANNI!"
     },
     {
       "id": "crossbow_expert",
       "name": "Esperto di Balestre (Crossbow Expert)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Ignori la proprietà di ricarica delle balestre in cui sei competente. Essere entro 1,5m da un nemico ostile non ti impone svantaggio ai tuoi attacchi a distanza. Quando attacchi con un'arma a una mano, puoi attaccare con una balestra a mano come azione bonus."
     },
     {
       "id": "dual_wielder",
       "name": "Combattere con Due Armi (Dual Wielder)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "+1 alla Classe Armatura mentre impugni un'arma da mischia separata in ciascuna mano. Puoi combattere con due armi anche se le armi non sono leggere. Puoi estrarre o rinfoderare due armi a una mano contemporaneamente."
     },
     {
       "id": "shield_master",
       "name": "Maestro degli Scudi (Shield Master)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Se compi l'Azione di Attacco nel tuo turno, puoi usare un'azione bonus per spingere una creatura entro 1,5m con il tuo scudo. Aggiungi il bonus di CA dello scudo a qualsiasi TS Destrezza contro effetti che bersagliano solo te. Se superi un TS DES che infligge metà danno, puoi usare la reazione per non subire ALCUN DANNO!"
     },
     {
       "id": "heavy_armor_master",
       "name": "Maestro delle Armature Pesanti (Heavy Armor Master)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": "Competenza nelle armature pesanti",
       "desc": "Aumenta la tua Forza di +1 (fino a un massimo di 20). Mentre indossi un'armatura pesante, i danni contundenti, perforanti e taglienti non magici che subisci sono RIDOTTI DI 3!"
     },
     {
       "id": "war_caster",
       "name": "Incantatore da Guerra (War Caster)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": "Capacità di lanciare almeno un incantesimo",
       "desc": "Hai VANTAGGIO ai tiri salvezza su Costituzione effettuati per mantenere la concentrazione sugli incantesimi quando subisci danni. Puoi compiere le componenti somatiche degli incantesimi anche mentre hai armi o scudo in entrambe le mani. Quando un nemico provoca un attacco di opportunità, puoi lanciare un incantesimo a bersaglio singolo invece di compiere un attacco!"
     },
     {
       "id": "resilient",
       "name": "Resiliente (Resilient)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Scegli un punteggio di caratteristica (es. Costituzione, Saggezza, Destrezza): aumenta quel punteggio di +1 (fino a 20) e ottieni COMPETENZA NEI TIRI SALVEZZA che utilizzano quella caratteristica!"
     },
     {
       "id": "lucky",
       "name": "Fortunato (Lucky)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "Hai 3 punti fortuna per riposo lungo. Puoi spendere un punto fortuna per tirare un d20 aggiuntivo ogni volta che effettui un tiro per colpire, prova di caratteristica o tiro salvezza (e scegliere quale usare), oppure per costringere un attaccante a ritirare il suo attacco contro di te!"
     },
     {
       "id": "alert",
       "name": "Allerta (Alert)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "+5 ai tiri di Iniziativa. Non puoi essere sorpreso finché sei cosciente. Le altre creature non ottengono vantaggio ai tiri per colpire contro di te per il solo fatto di essere nascoste o invisibili."
     },
     {
       "id": "tough",
       "name": "Robustezza (Tough)",
-      "source": "PHB",
+      "source": "Base",
       "prerequisite": null,
       "desc": "I tuoi Punti Ferita massimi aumentano immediatamente di una quantità pari al DOPPIO del tuo livello. Ogni volta che guadagni un livello in futuro, i tuoi PF massimi aumentano di altri +2 PF!"
     },
     {
       "id": "fey_touched",
       "name": "Toccato dal Piano Fatato (Fey Touched)",
-      "source": "TCoE",
+      "source": "Espansione II",
       "prerequisite": null,
       "desc": "+1 a Intelligenza, Saggezza o Carisma. Apprendi l'incantesimo Passo Nebbioso (Misty Step) e 1 incantesimo di 1° livello di Divinazione o Ammaliamento a scelta. Puoi lanciare ciascuno di essi 1 volta per riposo lungo senza consumare slot, oltre a poterli lanciare normalmente usando i tuoi slot incantesimo!"
     },
     {
       "id": "shadow_touched",
       "name": "Toccato dalla Coltre d'Ombra (Shadow Touched)",
-      "source": "TCoE",
+      "source": "Espansione II",
       "prerequisite": null,
       "desc": "+1 a Intelligenza, Saggezza o Carisma. Apprendi l'incantesimo Invisibilità e 1 incantesimo di 1° livello di Illusione o Necromanzia. Puoi lanciarli 1 volta gratis per riposo lungo e normalmente con i tuoi slot."
     },
     {
       "id": "telekinetic",
       "name": "Telecinetico (Telekinetic)",
-      "source": "TCoE",
+      "source": "Espansione II",
       "prerequisite": null,
       "desc": "+1 a Intelligenza, Saggezza o Carisma. Apprendi il trucchetto Mano Magica (invisibile, gittata estesa a 18m). Come azione bonus, puoi spingere o tirare telepaticamente una creatura entro 9m di 1,5 metri (TS Forza nega)."
     },
     {
       "id": "telepathic",
       "name": "Telepatico (Telepathic)",
-      "source": "TCoE",
+      "source": "Espansione II",
       "prerequisite": null,
       "desc": "+1 a Intelligenza, Saggezza o Carisma. Puoi comunicare telepaticamente con qualsiasi creatura entro 18 metri che sia in grado di comprendere almeno una lingua. Puoi lanciare Individuazione dei Pensieri 1 volta per riposo lungo gratis."
     },
     {
       "id": "skill_expert",
       "name": "Esperto nelle Abilità (Skill Expert)",
-      "source": "TCoE",
+      "source": "Espansione II",
       "prerequisite": null,
       "desc": "+1 a un punteggio di caratteristica a tua scelta. Ottieni competenza in un'abilità a tua scelta. Ottieni MAESTRIA (raddoppia il bonus di competenza) in un'abilità in cui sei già competente!"
     },
     {
       "id": "elven_accuracy",
       "name": "Precisione Elfica (Elven Accuracy)",
-      "source": "XGtE",
+      "source": "Espansione I",
       "prerequisite": "Elfo o Mezzelfo",
       "desc": "+1 a Destrezza, Intelligenza, Saggezza o Carisma. Ogni volta che hai vantaggio a un tiro per colpire basato su Destrezza, Intelligenza, Saggezza o Carisma, puoi ritirare uno dei due dadi (SUPER-VANTAGGIO con 3 d20)!"
     }
@@ -3376,11 +3376,11 @@ const DND_DATA = {
       "featuresByLevel": {
         "1": [
           {
-            "name": "Predatore Flessibile (Tasha)",
+            "name": "Predatore Flessibile (Opzionale)",
             "desc": "Marchio del Favorevole: lanci Marchio del Cacciatore senza consumare slot né concentrazione (bonus comp. volte)."
           },
           {
-            "name": "Esperto Esploratore (Tasha)",
+            "name": "Esperto Esploratore (Opzionale)",
             "desc": "Raddoppia il bonus di competenza su 1 abilità e ottieni velocità di nuotare e scalare."
           }
         ],
@@ -4115,7 +4115,7 @@ const DND_DATA = {
       "id": "barbarian_zealot",
       "classId": "barbarian",
       "name": "Cammino dello Zelota (Path of the Zealot)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Guerrieri che incanalano la potenza divina nella loro ira per compiere prodigi devastanti.",
       "features": [
         {
@@ -4149,7 +4149,7 @@ const DND_DATA = {
       "id": "barbarian_berserker",
       "classId": "barbarian",
       "name": "Cammino del Berserker",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Guerrieri che si abbandonano a una furia cieca incuranti dei pericoli.",
       "features": [
         {
@@ -4173,7 +4173,7 @@ const DND_DATA = {
       "id": "barbarian_totem",
       "classId": "barbarian",
       "name": "Cammino del Guerriero Totemico",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Guerrieri che stringono legami mistici con gli spiriti guida animali.",
       "features": [
         {
@@ -4202,7 +4202,7 @@ const DND_DATA = {
       "id": "barbarian_wildmagic",
       "classId": "barbarian",
       "name": "Cammino della Magia Selvaggia",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "L'ira attinge alle energie del Feywild scatenando imprevedibili effetti magici.",
       "features": [
         {
@@ -4226,7 +4226,7 @@ const DND_DATA = {
       "id": "fighter_champion",
       "classId": "fighter",
       "name": "Campione (Champion)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Maestri della perfezione atletica e della pura letalità marziale.",
       "features": [
         {
@@ -4255,7 +4255,7 @@ const DND_DATA = {
       "id": "fighter_battlemaster",
       "classId": "fighter",
       "name": "Maestro d'Armi (Battle Master)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Combattenti tattici che usano manovre e dadi superiorità per dominare il campo.",
       "features": [
         {
@@ -4279,7 +4279,7 @@ const DND_DATA = {
       "id": "fighter_echoknight",
       "classId": "fighter",
       "name": "Cavaliere dell'Eco (Echo Knight)",
-      "source": "EGtW (Guida di Wildemount)",
+      "source": "Espansione Extra",
       "desc": "Guerrieri che evocano ombre temporali di se stessi da linee temporali parallele.",
       "features": [
         {
@@ -4303,7 +4303,7 @@ const DND_DATA = {
       "id": "fighter_runeknight",
       "classId": "fighter",
       "name": "Cavaliere delle Rune (Rune Knight)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Guerrieri che incidono il potere delle rune dei giganti nelle proprie armi e armature.",
       "features": [
         {
@@ -4322,7 +4322,7 @@ const DND_DATA = {
       "id": "fighter_eldritch_knight",
       "classId": "fighter",
       "name": "Cavaliere Mistico (Eldritch Knight)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Fondono la maestria nelle armi con la magia arcana di abiurazione e invocazione.",
       "features": [
         {
@@ -4346,7 +4346,7 @@ const DND_DATA = {
       "id": "paladin_devotion",
       "classId": "paladin",
       "name": "Giuramento di Devozione",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Il cavaliere ideale senza macchia che combatte le tenebre con rettitudine.",
       "features": [
         {
@@ -4370,7 +4370,7 @@ const DND_DATA = {
       "id": "paladin_vengeance",
       "classId": "paladin",
       "name": "Giuramento di Vendetta",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Pietà per gli innocenti, distruzione implacabile per i malvagi.",
       "features": [
         {
@@ -4394,7 +4394,7 @@ const DND_DATA = {
       "id": "paladin_conquest",
       "classId": "paladin",
       "name": "Giuramento di Conquista",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Schiacciano il caos e piegano i nemici con il terrore assoluto.",
       "features": [
         {
@@ -4418,7 +4418,7 @@ const DND_DATA = {
       "id": "paladin_ancients",
       "classId": "paladin",
       "name": "Giuramento degli Antichi",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Cavalieri verdi custodi della bellezza, della gioia e dell'equilibrio naturale.",
       "features": [
         {
@@ -4437,7 +4437,7 @@ const DND_DATA = {
       "id": "cleric_life",
       "classId": "cleric",
       "name": "Dominio della Vita",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "I più grandi maestri dell'energia positiva e della guarigione miracolosa.",
       "features": [
         {
@@ -4466,7 +4466,7 @@ const DND_DATA = {
       "id": "cleric_twilight",
       "classId": "cleric",
       "name": "Dominio del Crepuscolo (Twilight)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Protettori che vegliano sulla transizione tra luce e tenebre portando conforto.",
       "features": [
         {
@@ -4490,7 +4490,7 @@ const DND_DATA = {
       "id": "cleric_peace",
       "classId": "cleric",
       "name": "Dominio della Pace (Peace)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Diplomatici sacri capaci di unire le anime in un legame protettivo indistruttibile.",
       "features": [
         {
@@ -4514,7 +4514,7 @@ const DND_DATA = {
       "id": "cleric_tempest",
       "classId": "cleric",
       "name": "Dominio della Tempesta",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Incanalano la furia del fulmine, del tuono e delle maree vendicatrici.",
       "features": [
         {
@@ -4538,7 +4538,7 @@ const DND_DATA = {
       "id": "rogue_swashbuckler",
       "classId": "rogue",
       "name": "Spadaccino (Swashbuckler)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Duellanti agili e spavaldi che eccellono nel combattimento singolo.",
       "features": [
         {
@@ -4562,7 +4562,7 @@ const DND_DATA = {
       "id": "rogue_soulknife",
       "classId": "rogue",
       "name": "Lama dell'Anima (Soulknife)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Assassini psionici che manifestano lame invisibili e comunicano con il pensiero.",
       "features": [
         {
@@ -4581,7 +4581,7 @@ const DND_DATA = {
       "id": "rogue_assassin",
       "classId": "rogue",
       "name": "Assassino (Assassin)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Specialisti nell'infiltrazione, veleni e letali imboscate al primo round.",
       "features": [
         {
@@ -4600,7 +4600,7 @@ const DND_DATA = {
       "id": "rogue_arcane_trickster",
       "classId": "rogue",
       "name": "Mistico Arcano (Arcane Trickster)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Fondono agilità ladresca con illusioni e ammaliamenti arcani.",
       "features": [
         {
@@ -4619,7 +4619,7 @@ const DND_DATA = {
       "id": "wizard_bladesinging",
       "classId": "wizard",
       "name": "Cantore della Lama (Bladesinging)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Guerrieri-maghi elfici che danzano sul campo fondendo scherma e incantesimi.",
       "features": [
         {
@@ -4643,7 +4643,7 @@ const DND_DATA = {
       "id": "wizard_evocation",
       "classId": "wizard",
       "name": "Scuola di Invocazione",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Padroni degli elementi distruttivi capaci di proteggere i propri alleati.",
       "features": [
         {
@@ -4662,7 +4662,7 @@ const DND_DATA = {
       "id": "wizard_divination",
       "classId": "wizard",
       "name": "Scuola di Divinazione",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Veggenti che leggono il tempo e piegano il destino a loro piacimento.",
       "features": [
         {
@@ -4681,7 +4681,7 @@ const DND_DATA = {
       "id": "wizard_abjuration",
       "classId": "wizard",
       "name": "Scuola di Abiurazione",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Maestri della protezione magica, controincantesimi e barriere difensive.",
       "features": [
         {
@@ -4700,7 +4700,7 @@ const DND_DATA = {
       "id": "druid_moon",
       "classId": "druid",
       "name": "Circolo della Luna (Circle of the Moon)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Feroci protettori delle terre selvagge che padroneggiano forme animali colossali.",
       "features": [
         {
@@ -4729,7 +4729,7 @@ const DND_DATA = {
       "id": "druid_stars",
       "classId": "druid",
       "name": "Circolo delle Stelle (Circle of Stars)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Osservatori celesti che incanalano il bagliore delle costellazioni.",
       "features": [
         {
@@ -4753,7 +4753,7 @@ const DND_DATA = {
       "id": "druid_land",
       "classId": "druid",
       "name": "Circolo della Terra (Circle of the Land)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Mistici e custodi delle antiche tradizioni legate agli ambienti naturali.",
       "features": [
         {
@@ -4777,7 +4777,7 @@ const DND_DATA = {
       "id": "monk_open_hand",
       "classId": "monk",
       "name": "Via della Mano Aperta (Way of the Open Hand)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "I maestri assoluti dell'arte marziale disarmata e del controllo corporeo.",
       "features": [
         {
@@ -4806,7 +4806,7 @@ const DND_DATA = {
       "id": "monk_shadow",
       "classId": "monk",
       "name": "Via dell'Ombra (Way of Shadow)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Ninja e assassini che scivolano nell'oscurità e colpiscono alle spalle.",
       "features": [
         {
@@ -4825,7 +4825,7 @@ const DND_DATA = {
       "id": "monk_mercy",
       "classId": "monk",
       "name": "Via della Misericordia (Way of Mercy)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Guaritori manipolatori del Ki della vita e del tocco letale del veleno.",
       "features": [
         {
@@ -4844,7 +4844,7 @@ const DND_DATA = {
       "id": "ranger_gloomstalker",
       "classId": "ranger",
       "name": "Cacciatore delle Tenebre (Gloom Stalker)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Letali predatori del sottosuolo invisibili a chi usa la vista nell'oscurità.",
       "features": [
         {
@@ -4868,7 +4868,7 @@ const DND_DATA = {
       "id": "ranger_hunter",
       "classId": "ranger",
       "name": "Cacciatore (Hunter)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Guerrieri dei boschi specializzati nell'abbattere colossi e orride orde.",
       "features": [
         {
@@ -4892,7 +4892,7 @@ const DND_DATA = {
       "id": "ranger_fey_wanderer",
       "classId": "ranger",
       "name": "Viandante delle Fate (Fey Wanderer)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Eroi benedetti dalla grazia e dall'inganno del Reame Fatato.",
       "features": [
         {
@@ -4916,7 +4916,7 @@ const DND_DATA = {
       "id": "sorcerer_draconic",
       "classId": "sorcerer",
       "name": "Stirpe Draconica (Draconic Bloodline)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "La magia ancestrale dei draghi scorre nelle loro vene corazzandone il corpo.",
       "features": [
         {
@@ -4935,7 +4935,7 @@ const DND_DATA = {
       "id": "sorcerer_wild",
       "classId": "sorcerer",
       "name": "Magia Selvaggia (Wild Magic)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Manipolano le forze caotiche del caso scatenando tempeste di pura magia grezza.",
       "features": [
         {
@@ -4959,7 +4959,7 @@ const DND_DATA = {
       "id": "sorcerer_divine",
       "classId": "sorcerer",
       "name": "Anima Prescelta (Divine Soul)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Benedetti da una scintilla divina, attingono indistintamente al potere arcano e sacro.",
       "features": [
         {
@@ -4983,7 +4983,7 @@ const DND_DATA = {
       "id": "sorcerer_aberrant",
       "classId": "sorcerer",
       "name": "Mente Aberrante (Aberrant Mind)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Invasati dalle energie psioniche del Far Realm, dominano menti e pensieri.",
       "features": [
         {
@@ -5002,7 +5002,7 @@ const DND_DATA = {
       "id": "warlock_hexblade",
       "classId": "warlock",
       "name": "Lama del Sottomondo (Hexblade)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Patto con le oscure entità senzienti della Coltre Oscura artefici di armi leggendarie.",
       "features": [
         {
@@ -5026,7 +5026,7 @@ const DND_DATA = {
       "id": "warlock_fiend",
       "classId": "warlock",
       "name": "Il Signore Immondo (The Fiend)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Patto con signori dei Nove Inferi o dell'Abisso bramosi di anime.",
       "features": [
         {
@@ -5045,7 +5045,7 @@ const DND_DATA = {
       "id": "warlock_great_old_one",
       "classId": "warlock",
       "name": "Il Grande Antico (The Great Old One)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Patto con inconoscibili entità stellari che dormono al di là dello spazio.",
       "features": [
         {
@@ -5064,7 +5064,7 @@ const DND_DATA = {
       "id": "bard_eloquence",
       "classId": "bard",
       "name": "Collegio dell'Eloquenza",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Retori insuperabili le cui parole piegano le menti e rincuorano gli alleati.",
       "features": [
         {
@@ -5088,7 +5088,7 @@ const DND_DATA = {
       "id": "bard_lore",
       "classId": "bard",
       "name": "Collegio della Sapienza (College of Lore)",
-      "source": "PHB (Manuale del Giocatore)",
+      "source": "Base",
       "desc": "Eruditi che raccolgono segreti del multiverso e padroneggiano incantesimi rubati.",
       "features": [
         {
@@ -5112,7 +5112,7 @@ const DND_DATA = {
       "id": "bard_swords",
       "classId": "bard",
       "name": "Collegio delle Spade (College of Swords)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Artisti della lama che uniscono abilità circensi a tecniche di scherma letale.",
       "features": [
         {
@@ -5141,7 +5141,7 @@ const DND_DATA = {
       "id": "artificer_battlesmith",
       "classId": "artificer",
       "name": "Fabbro da Battaglia (Battle Smith)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Un guerriero corazzato che unisce magia metallurgica e combatte affiancato da un difensore d'acciaio.",
       "features": [
         {
@@ -5175,7 +5175,7 @@ const DND_DATA = {
       "id": "artificer_artillerist",
       "classId": "artificer",
       "name": "Artigliere (Artillerist)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Specialista in devastazione a distanza e cannoni arcani eldritch portatili.",
       "features": [
         {
@@ -5194,7 +5194,7 @@ const DND_DATA = {
       "id": "artificer_armorer",
       "classId": "artificer",
       "name": "Armaiolo (Armorer)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Indossa un'armatura potenziata che diventa una seconda pelle cibernetica.",
       "features": [
         {
@@ -5218,7 +5218,7 @@ const DND_DATA = {
       "id": "cleric_forge",
       "classId": "cleric",
       "name": "Dominio della Forgia (Forge Domain)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Chierici che venerano gli dei fabbri e incanalano il fuoco e il metallo sacro.",
       "features": [
         {
@@ -5242,7 +5242,7 @@ const DND_DATA = {
       "id": "cleric_grave",
       "classId": "cleric",
       "name": "Dominio della Tomba (Grave Domain)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Guardiani del confine tra la vita e la morte che puniscono i non morti e sostengono chi sta morendo.",
       "features": [
         {
@@ -5266,7 +5266,7 @@ const DND_DATA = {
       "id": "wizard_war_magic",
       "classId": "wizard",
       "name": "Tradizione della Magia della Guerra (War Magic)",
-      "source": "XGtE (Guida di Xanathar)",
+      "source": "Espansione I",
       "desc": "Magi addestrati sul campo di battaglia che combinano abiurazione e invocazione rapida.",
       "features": [
         {
@@ -5285,7 +5285,7 @@ const DND_DATA = {
       "id": "wizard_scribes",
       "classId": "wizard",
       "name": "Ordine degli Scribi (Order of Scribes)",
-      "source": "TCoE (Calderone di Tasha)",
+      "source": "Espansione II",
       "desc": "Magi che animano il loro grimorio e possono manipolare le formule di lancio.",
       "features": [
         {
@@ -5299,13 +5299,13 @@ const DND_DATA = {
   "spells": [
     {
       "id": "acid_arrow",
-      "name": "Freccia Acida di Melf (Acid Arrow)",
+      "name": "Freccia Acida (Acid Arrow)",
       "level": 2,
       "school": "Invocazione",
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (Powdered rhubarb leaf and an adder's stomach.)",
@@ -5324,7 +5324,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -5343,7 +5343,7 @@ const DND_DATA = {
         "paladin",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A tiny strip of white cloth.)",
@@ -5362,7 +5362,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "9 metri",
       "components": "V, S, M (A tiny bell and a piece of fine silver wire.)",
@@ -5381,7 +5381,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -5400,7 +5400,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A morsel of food.)",
@@ -5419,7 +5419,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A morsel of food.)",
@@ -5436,7 +5436,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -5454,7 +5454,7 @@ const DND_DATA = {
         "cleric",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "3 metri",
       "components": "V, S, M (A drop of blood, a piece of flesh, and a pinch of bone dust.)",
@@ -5473,7 +5473,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -5490,7 +5490,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -5508,7 +5508,7 @@ const DND_DATA = {
         "cleric",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A pinch of powdered iron or iron filings.)",
@@ -5526,7 +5526,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 ora",
       "range": "18 metri",
       "components": "V, S, M (Either a lump of alum soaked in vinegar for the antipathy effect or a drop of ho)",
@@ -5545,7 +5545,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A bit of bat fur.)",
@@ -5556,13 +5556,13 @@ const DND_DATA = {
     },
     {
       "id": "arcane_hand",
-      "name": "Mano Arcana di Bigby (Bigby's Hand)",
+      "name": "Mano Arcana (Arcane Hand)",
       "level": 5,
       "school": "Invocazione",
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (An eggshell and a snakeskin glove.)",
@@ -5580,7 +5580,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Gold dust worth at least 25gp, which the spell consumes.)",
@@ -5591,14 +5591,14 @@ const DND_DATA = {
     },
     {
       "id": "arcane_sword",
-      "name": "Spada Arcana di Mordenkainen (Arcane Sword)",
+      "name": "Spada Arcana (Arcane Sword)",
       "level": 7,
       "school": "Invocazione",
       "classes": [
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A miniature platinum sword with a grip and pommel of copper and zinc, worth 250 )",
@@ -5609,13 +5609,13 @@ const DND_DATA = {
     },
     {
       "id": "arcanists_magic_aura",
-      "name": "Aura Magica di Nystul (Magic Aura)",
+      "name": "Aura Magica (Arcanist's Magic Aura)",
       "level": 2,
       "school": "Illusione",
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A small square of silk.)",
@@ -5634,7 +5634,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 ora",
       "range": "3 metri",
       "components": "V, S, M (For each creature you affect with this spell, you must provide one jacinth worth)",
@@ -5651,7 +5651,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Incantatore",
       "components": "V, S, M (Specially marked sticks, bones, or similar tokens worth at least 25gp.)",
@@ -5669,7 +5669,7 @@ const DND_DATA = {
         "bard",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "8 ore",
       "range": "Contatto",
       "components": "V, S, M (An agate worth at least 1,000 gp, which the spell consumes.)",
@@ -5720,7 +5720,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A handful of oak bark.)",
@@ -5737,7 +5737,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -5756,7 +5756,7 @@ const DND_DATA = {
         "cleric",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -5767,13 +5767,13 @@ const DND_DATA = {
     },
     {
       "id": "black_tentacles",
-      "name": "Tentacoli Neri di Evard (Black Tentacles)",
+      "name": "Tentacoli Neri (Black Tentacles)",
       "level": 4,
       "school": "Evocazione",
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (A piece of tentacle from a giant octopus or a giant squid)",
@@ -5790,7 +5790,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S",
@@ -5825,7 +5825,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -5845,7 +5845,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V",
@@ -5864,7 +5864,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -5883,7 +5883,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V",
@@ -5900,7 +5900,7 @@ const DND_DATA = {
       "classes": [
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V",
@@ -5932,7 +5932,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -5950,7 +5950,7 @@ const DND_DATA = {
         "bard",
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -5986,7 +5986,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -6021,7 +6021,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, S, M (The powder of a crushed black pearl worth at least 500 gp.)",
@@ -6041,7 +6041,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "1 mile",
       "components": "V, S, M (A focus worth at least 100gp, either a jeweled horn for hearing or a glass eye f)",
@@ -6058,7 +6058,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 ora",
       "range": "Contatto",
       "components": "V, S, M (A diamond worth at least 1,000 gp and at least 1 cubic inch of flesh of the crea)",
@@ -6076,7 +6076,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -6094,7 +6094,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A pinch of powder or sand that is colored red, yellow, and blue.)",
@@ -6112,7 +6112,7 @@ const DND_DATA = {
         "cleric",
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V",
@@ -6129,7 +6129,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Incantatore",
       "components": "V, S, M (Incense and a vial of holy or unholy water.)",
@@ -6147,7 +6147,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Incantatore",
       "components": "V, S",
@@ -6167,7 +6167,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A pinch of soot and salt.)",
@@ -6184,7 +6184,7 @@ const DND_DATA = {
       "classes": [
         "bard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -6219,7 +6219,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (Three walnut shells.)",
@@ -6237,7 +6237,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -6254,7 +6254,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "27 metri",
       "components": "V, S",
@@ -6272,7 +6272,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "27 metri",
       "components": "V, S, M (Burning incense for air, soft clay for earth, sulfur and phosphorus for fire, or)",
@@ -6290,7 +6290,7 @@ const DND_DATA = {
         "druid",
         "warlock"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "27 metri",
       "components": "V, S",
@@ -6308,7 +6308,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "27 metri",
       "components": "V, S",
@@ -6326,7 +6326,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (One holly berry per creature summoned.)",
@@ -6344,7 +6344,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Incantatore",
       "components": "V",
@@ -6362,7 +6362,7 @@ const DND_DATA = {
         "cleric",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -6379,7 +6379,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "Incantatore",
       "components": "V, S, M (A statuette of yourself carved from ivory and decorated with gems worth at least)",
@@ -6398,7 +6398,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Ruby dust worth 50 gp, which the spell consumes.)",
@@ -6417,7 +6417,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "90 metri",
       "components": "V, S, M (A drop of water and a pinch of dust.)",
@@ -6436,7 +6436,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "Incantatore",
       "components": "V, S, M (Burning incense and bits of earth and wood mixed in water.)",
@@ -6471,7 +6471,7 @@ const DND_DATA = {
         "druid",
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -6490,7 +6490,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "3 metri",
       "components": "V, S, M (One clay pot filled with grave dirt, one clay pot filled with brackish water, an)",
@@ -6508,7 +6508,7 @@ const DND_DATA = {
         "cleric",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A drop of water if creating water, or a few grains of sand if destroying it.)",
@@ -6526,7 +6526,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "9 metri",
       "components": "V, S, M (A tiny piece of matter of the same type of the item you plan to create.)",
@@ -6563,7 +6563,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A bit of phosphorus or wychwood, or a glowworm.)",
@@ -6600,7 +6600,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Either a pinch of dried carrot or an agate.)",
@@ -6621,7 +6621,7 @@ const DND_DATA = {
         "ranger",
         "sorcerer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -6654,7 +6654,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, S, M (A tiny ball of bat guano and sulfur.)",
@@ -6672,7 +6672,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "S",
@@ -6690,7 +6690,7 @@ const DND_DATA = {
         "cleric",
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -6730,7 +6730,7 @@ const DND_DATA = {
         "paladin",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A yew leaf.)",
@@ -6749,7 +6749,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A copper coin.)",
@@ -6786,7 +6786,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -6819,7 +6819,7 @@ const DND_DATA = {
         "cleric",
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (Holy water or powdered silver and iron.)",
@@ -6856,7 +6856,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (Incense and a sacrificial offering appropriate to your religion, together worth )",
@@ -6873,7 +6873,7 @@ const DND_DATA = {
       "classes": [
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V, S",
@@ -6890,7 +6890,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "9 metri",
       "components": "V",
@@ -6908,7 +6908,7 @@ const DND_DATA = {
         "druid",
         "sorcerer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -6928,7 +6928,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -6947,7 +6947,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -6966,7 +6966,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Special",
       "components": "V, S, M (A handful of sand, a dab of ink, and a writing quill plucked from a sleeping bir)",
@@ -6983,7 +6983,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -7034,7 +7034,7 @@ const DND_DATA = {
         "sorcerer",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Fur or a feather from a beast.)",
@@ -7053,7 +7053,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A pinch iron powder.)",
@@ -7070,7 +7070,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S",
@@ -7088,7 +7088,7 @@ const DND_DATA = {
         "bard",
         "warlock"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -7109,7 +7109,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -7128,7 +7128,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V, S",
@@ -7148,7 +7148,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -7166,7 +7166,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "36 metri",
       "components": "V, S",
@@ -7198,7 +7198,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A tiny silver whistle, a piece of bone, and a thread)",
@@ -7216,7 +7216,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A small amount of alcohol or distilled spirits.)",
@@ -7269,7 +7269,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, S, M (A handful of clay, crystal, glass, or mineral spheres.)",
@@ -7286,7 +7286,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 ora",
       "range": "3 metri",
       "components": "V, S, M (10gp worth of charcoal, incense, and herbs that must be consumed by fire in a br)",
@@ -7303,7 +7303,7 @@ const DND_DATA = {
       "classes": [
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "9 metri",
       "components": "V, S",
@@ -7322,7 +7322,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -7341,7 +7341,7 @@ const DND_DATA = {
         "cleric",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Incantatore",
       "components": "V, S, M (A set of divinatory tools--such as bones, ivory sticks, cards, teeth, or carved )",
@@ -7360,7 +7360,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -7392,7 +7392,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A little phosphorus or a firefly.)",
@@ -7411,7 +7411,7 @@ const DND_DATA = {
         "druid",
         "sorcerer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, S",
@@ -7443,7 +7443,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V, S, M (Leaf of sumac.)",
@@ -7460,7 +7460,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (Pinch of sulfur.)",
@@ -7478,7 +7478,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A bit of tallow, a pinch of brimstone, and a dusting of powdered iron.)",
@@ -7496,7 +7496,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A pinch of lime, water, and earth.)",
@@ -7513,7 +7513,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A drop of mercury.)",
@@ -7549,7 +7549,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -7566,7 +7566,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "Contatto",
       "components": "V, S, M (A sprinkling of holy water, rare incense, and powdered ruby worth at least 1,000)",
@@ -7620,7 +7620,7 @@ const DND_DATA = {
         "ranger",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A leather strap, bound around the arm or a similar appendage.)",
@@ -7637,7 +7637,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "90 metri",
       "components": "V, S, M (A small crystal sphere.)",
@@ -7657,7 +7657,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A bit of gauze and a wisp of smoke.)",
@@ -7676,7 +7676,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A diamond worth at least 5,000gp.)",
@@ -7697,7 +7697,7 @@ const DND_DATA = {
         "paladin",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "18 metri",
       "components": "V",
@@ -7715,7 +7715,7 @@ const DND_DATA = {
         "cleric",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A pinch of salt and one copper piece placed on each of the corpse's eyes, which )",
@@ -7732,7 +7732,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -7750,7 +7750,7 @@ const DND_DATA = {
         "bard",
         "warlock"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V",
@@ -7785,7 +7785,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 ora",
       "range": "Contatto",
       "components": "V, S, M (Incense and powdered diamond worth at least 200 gp, which the spell consumes.)",
@@ -7803,7 +7803,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A sprig of mistletoe.)",
@@ -7821,7 +7821,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A bit of pork rind or butter.)",
@@ -7870,7 +7870,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V",
@@ -7888,7 +7888,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "Contatto",
       "components": "V, S, M (Burning incense, a small measure of brimstone and oil, a knotted string, a small)",
@@ -7936,7 +7936,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A legume seed.)",
@@ -7953,7 +7953,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "24 hours",
       "range": "Contatto",
       "components": "V, S, M (Herbs, oils, and incense worth at least 1,000 gp, which the spell consumes.)",
@@ -7973,7 +7973,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "90 metri",
       "components": "V, S, M (A stone, a twig, and a bit of green plant.)",
@@ -7990,7 +7990,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -8055,7 +8055,7 @@ const DND_DATA = {
         "druid",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A piece of iron and a flame.)",
@@ -8072,7 +8072,7 @@ const DND_DATA = {
       "classes": [
         "warlock"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 reazione",
       "range": "18 metri",
       "components": "V, S",
@@ -8090,7 +8090,7 @@ const DND_DATA = {
         "cleric",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "9 metri",
       "components": "V, S, M (A gem-encrusted bowl worth at least 1,000gp, which the spell consumes.)",
@@ -8108,7 +8108,7 @@ const DND_DATA = {
         "bard",
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -8119,14 +8119,14 @@ const DND_DATA = {
     },
     {
       "id": "hideous_laughter",
-      "name": "Risata Incontenibile di Tasha (Tasha's Hideous Laughter)",
+      "name": "Risata Incontenibile (Hideous Laughter)",
       "level": 1,
       "school": "Ammaliamento",
       "classes": [
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (Tiny tarts and a feather that is waved in the air.)",
@@ -8146,7 +8146,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (A small piece of iron.)",
@@ -8182,7 +8182,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A tiny reliquary worth at least 1,000gp containing a sacred relic, such as a scr)",
@@ -8232,7 +8232,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "90 metri",
       "components": "V, S, M (A pinch of dust and a few drops of water.)",
@@ -8251,7 +8251,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "V, S, M (A pearl worth at least 100gp and an owl feather.)",
@@ -8270,7 +8270,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "S, M (A lead-based ink worth at least 10gp, which this spell consumes.)",
@@ -8288,7 +8288,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "9 metri",
       "components": "V, S, M (A vellum depiction or a carved statuette in the likeness of the target, and a sp)",
@@ -8306,7 +8306,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, S",
@@ -8323,7 +8323,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -8342,7 +8342,7 @@ const DND_DATA = {
         "druid",
         "sorcerer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "90 metri",
       "components": "V, S, M (A few grains of sugar, some kernels of grain, and a smear of fat.)",
@@ -8359,7 +8359,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "V, S, M (A sapphire worth 1,000 gp.)",
@@ -8394,7 +8394,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V",
@@ -8415,7 +8415,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A grasshopper's hind leg.)",
@@ -8434,7 +8434,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V",
@@ -8453,7 +8453,7 @@ const DND_DATA = {
         "cleric",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "Incantatore",
       "components": "V, S, M (Incense worth at least 250 gp, which the spell consumes, and four ivory strips w)",
@@ -8490,7 +8490,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (Either a small leather loop or a piece of golden wire bent into a cup shape with)",
@@ -8510,7 +8510,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, M (A firefly or phosphorescent moss.)",
@@ -8544,7 +8544,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A bit of fur from a bloodhound.)",
@@ -8566,7 +8566,7 @@ const DND_DATA = {
         "ranger",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A bit of fur from a bloodhound.)",
@@ -8588,7 +8588,7 @@ const DND_DATA = {
         "ranger",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A forked twig.)",
@@ -8609,7 +8609,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A pinch of dirt.)",
@@ -8661,7 +8661,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "3 metri",
       "components": "V, S, M (Holy water or powdered silver and iron worth at least 100 gp, which the spell co)",
@@ -8678,7 +8678,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Incantatore",
       "components": "V, S, M (A gem, crystal, reliquary, or some other ornamental container worth at least 500)",
@@ -8712,7 +8712,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "9 metri",
       "components": "V, S, M (A honeycomb and jade dust of at least 10 inches, the spell consumes.)",
@@ -8731,7 +8731,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "Contatto",
       "components": "V, S",
@@ -8749,7 +8749,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "90 metri",
       "components": "V, S, M (A miniature portal carved from ivory, a small piece of polished marble, and a ti)",
@@ -8769,7 +8769,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A bit of fleece.)",
@@ -8816,7 +8816,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "18 metri",
       "components": "V",
@@ -8836,7 +8836,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, M (A snake's tongue and either a bit of honeycomb or a drop of sweet oil.)",
@@ -8867,7 +8867,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -8888,7 +8888,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "V, S, M (Two lodestones.)",
@@ -8907,7 +8907,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A short piece of copper wire.)",
@@ -8973,7 +8973,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "Vista",
       "components": "V, S",
@@ -9007,7 +9007,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "S",
@@ -9041,7 +9041,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -9058,7 +9058,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (Several seeds of any moonseed plant and a piece of opalescent feldspar.)",
@@ -9077,7 +9077,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (An iron blade and a small bag containing a mixture of soils--clay, loam, and san)",
@@ -9096,7 +9096,7 @@ const DND_DATA = {
         "ranger",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A pinch of diamond dust worth 25 gp sprinkled over the target, which the spell c)",
@@ -9128,7 +9128,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A pinch of sesame seeds.)",
@@ -9145,7 +9145,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -9162,7 +9162,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "9 metri",
       "components": "V, S",
@@ -9179,7 +9179,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "18 metri",
       "components": "V, S",
@@ -9199,7 +9199,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 ora",
       "range": "18 metri",
       "components": "V, S, M (A jewel worth at least 1,000 gp, which the spell consumes.)",
@@ -9236,7 +9236,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, S",
@@ -9256,7 +9256,7 @@ const DND_DATA = {
         "wizard",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "3 metri",
       "components": "V, S",
@@ -9310,7 +9310,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V",
@@ -9327,7 +9327,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "9 metri",
       "components": "V",
@@ -9362,7 +9362,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -9379,7 +9379,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -9396,7 +9396,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "36 metri",
       "components": "V, S, M (A thin sheet of lead, a piece of opaque glass, a wad of cotton or cloth, and pow)",
@@ -9413,7 +9413,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -9431,7 +9431,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A bit of fleece and jade dust worth at least 25 gp.)",
@@ -9449,7 +9449,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "500 miles",
       "components": "V, S, M (A small replica of you made from materials worth at least 5 gp.)",
@@ -9471,7 +9471,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -9491,7 +9491,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Holy water or powdered silver and iron, which the spell consumes.)",
@@ -9512,7 +9512,7 @@ const DND_DATA = {
         "ranger",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -9532,7 +9532,7 @@ const DND_DATA = {
         "paladin",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "3 metri",
       "components": "V, S",
@@ -9566,7 +9566,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -9600,7 +9600,7 @@ const DND_DATA = {
         "cleric",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "V, S, M (A prayer wheel and holy water.)",
@@ -9617,7 +9617,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 ora",
       "range": "Contatto",
       "components": "V, S, M (Rare oils and unguents worth at least 1,000 gp, which the spell consumes.)",
@@ -9637,7 +9637,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S",
@@ -9654,7 +9654,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A hemispherical piece of clear crystal and a matching hemispherical piece of gum)",
@@ -9672,7 +9672,7 @@ const DND_DATA = {
         "cleric",
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A miniature cloak.)",
@@ -9706,7 +9706,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "30 metri",
       "components": "V, S, M (A lodestone and iron filings.)",
@@ -9739,7 +9739,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Powdered corn extract and a twisted loop of parchment.)",
@@ -9771,7 +9771,7 @@ const DND_DATA = {
         "cleric",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "9 metri",
       "components": "V, S, M (A small silver mirror.)",
@@ -9807,7 +9807,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "10 minuti",
       "range": "Incantatore",
       "components": "V, S, M (A focus worth at least 1,000 gp, such as a crystal ball, a silver mirror, or a f)",
@@ -9824,7 +9824,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (An exquisite chest, 3 feet by 2 feet by 2 feet, constructed from rare materials )",
@@ -9844,7 +9844,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A dash of talc and a small amount of silver powder.)",
@@ -9863,7 +9863,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S",
@@ -9882,7 +9882,7 @@ const DND_DATA = {
         "cleric",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Illimitata",
       "components": "V, S, M (A short piece of fine copper wire.)",
@@ -9899,7 +9899,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A powder composed of diamond, emerald, ruby, and sapphire dust worth at least 5,)",
@@ -9917,7 +9917,7 @@ const DND_DATA = {
         "druid",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A jade circlet worth at least 1,500 gp, which you must place on your head before)",
@@ -9967,7 +9967,7 @@ const DND_DATA = {
         "cleric",
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione bonus",
       "range": "18 metri",
       "components": "V, S, M (A small parchment with a bit of holy text written on it.)",
@@ -10015,7 +10015,7 @@ const DND_DATA = {
         "cleric",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -10034,7 +10034,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A bit of fleece.)",
@@ -10051,7 +10051,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "12 hours",
       "range": "Contatto",
       "components": "V, S, M (Snow or ice in quantities sufficient to made a life-size copy of the duplicated )",
@@ -10086,7 +10086,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, S, M (A pinch of dust and a few drops of water.)",
@@ -10134,7 +10134,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -10152,7 +10152,7 @@ const DND_DATA = {
         "bard",
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "3 metri",
       "components": "V, S, M (Burning incense.)",
@@ -10171,7 +10171,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -10191,7 +10191,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A drop of bitumen and a spider.)",
@@ -10253,7 +10253,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (A rotten egg or several skunk cabbage leaves.)",
@@ -10273,7 +10273,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Soft clay, to be crudely worked into the desired shape for the stone object.)",
@@ -10294,7 +10294,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (Diamond dust worth 100 gp, which the spell consumes.)",
@@ -10311,7 +10311,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Vista",
       "components": "V, S",
@@ -10347,7 +10347,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (A magnifying glass.)",
@@ -10382,7 +10382,7 @@ const DND_DATA = {
         "cleric",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "V, S, M (Mercury, phosphorus, and powdered diamond and opal with a total value of at leas)",
@@ -10400,7 +10400,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -10411,13 +10411,13 @@ const DND_DATA = {
     },
     {
       "id": "telepathic_bond",
-      "name": "Legame Telepatico di Rary (Telepathic Bond)",
+      "name": "Legame Telepatico (Telepathic Bond)",
       "level": 5,
       "school": "Divinazione",
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (Pieces of eggshell from two different kinds of creatures)",
@@ -10452,7 +10452,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "3 metri",
       "components": "V, M (Rare chalks and inks infused with precious gems with 50 gp, which the spell cons)",
@@ -10516,7 +10516,7 @@ const DND_DATA = {
         "bard",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "Incantatore",
       "components": "V, S, M (A small crystal bead.)",
@@ -10537,7 +10537,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, M (A small clay model of a ziggurat.)",
@@ -10554,7 +10554,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "3 metri",
       "components": "V, S",
@@ -10572,7 +10572,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -10624,7 +10624,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (An ointment for the eyes that costs 25gp; is made from mushroom powder, saffron,)",
@@ -10644,7 +10644,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "S",
@@ -10663,7 +10663,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (A piece of string and a bit of wood.)",
@@ -10681,7 +10681,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -10742,7 +10742,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A small piece of quartz.)",
@@ -10761,7 +10761,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A small block of granite.)",
@@ -10778,7 +10778,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A handful of thorns.)",
@@ -10795,7 +10795,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "Contatto",
       "components": "V, S, M (A pair of platinum rings worth at least 50gp each, which you and the target must)",
@@ -10816,7 +10816,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A short piece of reed or straw.)",
@@ -10837,7 +10837,7 @@ const DND_DATA = {
         "sorcerer",
         "artificer"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V, S, M (A piece of cork.)",
@@ -10869,7 +10869,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -10886,7 +10886,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 minuto",
       "range": "9 metri",
       "components": "V, S, M (Fire and holy water.)",
@@ -10904,7 +10904,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (A tiny fan and a feather of exotic origin.)",
@@ -10936,7 +10936,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "2 metri",
       "components": "V",
@@ -10955,7 +10955,7 @@ const DND_DATA = {
         "cleric",
         "paladin"
       ],
-      "source": "PHB",
+      "source": "Base",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -10975,7 +10975,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "1,5 metri",
       "components": "S, M (un'arma del valore di almeno 1 ma)",
@@ -10995,7 +10995,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "1,5 metri",
       "components": "S, M (un'arma del valore di almeno 1 ma)",
@@ -11014,7 +11014,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -11033,7 +11033,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V",
@@ -11050,7 +11050,7 @@ const DND_DATA = {
       "classes": [
         "cleric"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "Incantatore (raggio 1,5m)",
       "components": "V, M (un simbolo sacro)",
@@ -11067,7 +11067,7 @@ const DND_DATA = {
       "classes": [
         "druid"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "Contatto",
       "components": "S",
@@ -11087,7 +11087,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "Incantatore (raggio 1,5m)",
       "components": "V",
@@ -11108,7 +11108,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 reazione",
       "range": "Incantatore",
       "components": "S",
@@ -11125,7 +11125,7 @@ const DND_DATA = {
       "classes": [
         "sorcerer"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -11142,7 +11142,7 @@ const DND_DATA = {
       "classes": [
         "ranger"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V",
@@ -11161,7 +11161,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "45 metri",
       "components": "S",
@@ -11181,7 +11181,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "Incantatore (raggio 3m)",
       "components": "V, S",
@@ -11201,7 +11201,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "S, M (7,5m di corda consumata)",
@@ -11212,7 +11212,7 @@ const DND_DATA = {
     },
     {
       "id": "tashas_caustic_brew",
-      "name": "Infuso Caustico di Tasha (Tasha's Caustic Brew)",
+      "name": "Infuso Caustico (Caustic Brew)",
       "level": 1,
       "school": "Invocazione",
       "classes": [
@@ -11220,7 +11220,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "Incantatore (linea di 9m)",
       "components": "V, S, M (un pezzo di cibo andato a male)",
@@ -11239,7 +11239,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V, S",
@@ -11257,7 +11257,7 @@ const DND_DATA = {
         "druid",
         "ranger"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione bonus",
       "range": "18 metri",
       "components": "V, S",
@@ -11275,7 +11275,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione bonus",
       "range": "Contatto",
       "components": "V, S, M (un peperoncino piccante)",
@@ -11286,14 +11286,14 @@ const DND_DATA = {
     },
     {
       "id": "tashas_mind_whip",
-      "name": "Frusta Mentale di Tasha (Tasha's Mind Whip)",
+      "name": "Frusta Mentale (Mind Whip)",
       "level": 2,
       "school": "Ammaliamento",
       "classes": [
         "sorcerer",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V",
@@ -11313,7 +11313,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V, S",
@@ -11331,7 +11331,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (un teschio dorato del valore di 300 mo)",
@@ -11351,7 +11351,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (un fiore dorato del valore di 300 mo)",
@@ -11369,7 +11369,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (lacrime in una boccetta di cristallo da 300 mo)",
@@ -11388,7 +11388,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S, M (un pezzo d'ossidiana)",
@@ -11407,7 +11407,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V",
@@ -11425,7 +11425,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 minuto",
       "range": "Contatto",
       "components": "V, S",
@@ -11442,7 +11442,7 @@ const DND_DATA = {
       "classes": [
         "warlock"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (un occhio mummificato in un cristallo da 150 mo)",
@@ -11461,7 +11461,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -11479,14 +11479,14 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (un tentacolo placcato in platino da 400 mo)",
       "duration": "Concentrazione, fino a 1 ora",
       "concentration": true,
       "ritual": false,
-      "desc": "Evochi uno spirito aberrante del Reame Remoto (Beholderoculare, Stella Spettrale o Melma). Scaglia dardi oculari psichici o attacca con tentacoli rigeneranti e sguardi paralizzanti."
+      "desc": "Evochi uno spirito aberrante del Reame Remoto (Occhio Aberrante, Stella Spettrale o Melma). Scaglia dardi oculari psichici o attacca con tentacoli rigeneranti e sguardi paralizzanti."
     },
     {
       "id": "summon_construct",
@@ -11497,7 +11497,7 @@ const DND_DATA = {
         "wizard",
         "artificer"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (una serratura di pietra decorata da 400 mo)",
@@ -11516,7 +11516,7 @@ const DND_DATA = {
         "ranger",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (un fossile in un'urna d'oro da 400 mo)",
@@ -11536,7 +11536,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "36 metri",
       "components": "V, S",
@@ -11554,7 +11554,7 @@ const DND_DATA = {
         "ranger",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "9 metri",
       "components": "S, M (un'arma da mischia da almeno 1 ma)",
@@ -11572,7 +11572,7 @@ const DND_DATA = {
         "cleric",
         "paladin"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione bonus",
       "range": "Contatto",
       "components": "V, S",
@@ -11590,7 +11590,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S",
@@ -11608,7 +11608,7 @@ const DND_DATA = {
         "cleric",
         "paladin"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "27 metri",
       "components": "V, S, M (un reliquiario d'oro da 500 mo)",
@@ -11627,7 +11627,7 @@ const DND_DATA = {
         "sorcerer",
         "wizard"
       ],
-      "source": "FTD / TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (un oggetto dal tesoro di un drago da 500 mo)",
@@ -11638,7 +11638,7 @@ const DND_DATA = {
     },
     {
       "id": "tashas_otherworldly_guise",
-      "name": "Aspetto Ultraterreno di Tasha (Tasha's Otherworldly Guise)",
+      "name": "Aspetto Ultraterreno (Otherworldly Guise)",
       "level": 6,
       "school": "Trasmutazione",
       "classes": [
@@ -11646,7 +11646,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione bonus",
       "range": "Incantatore",
       "components": "V, S, M (un oggetto sacro o sacrilego da 500 mo)",
@@ -11665,7 +11665,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "9 metri",
       "components": "V",
@@ -11684,7 +11684,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S",
@@ -11701,7 +11701,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "EGtW / TCoE",
+      "source": "Espansione II",
       "time": "1 azione",
       "range": "18 metri",
       "components": "V, S, M (due bobine di filo di platino da 250 mo)",
@@ -11719,7 +11719,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "45 metri",
       "components": "V, M (una goccia di pece mescolata a un cervello di pipistrello)",
@@ -11736,7 +11736,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "18 metri",
       "components": "S",
@@ -11755,7 +11755,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "TCoE",
+      "source": "Espansione II",
       "time": "1 azione bonus",
       "range": "18 metri",
       "components": "V, S",
@@ -11775,7 +11775,7 @@ const DND_DATA = {
         "warlock",
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "27 metri",
       "components": "S",
@@ -11792,7 +11792,7 @@ const DND_DATA = {
       "classes": [
         "wizard"
       ],
-      "source": "XGtE",
+      "source": "Espansione I",
       "time": "1 azione",
       "range": "Incantatore",
       "components": "V, S, M (un pezzo di adamantio del valore di 500 mo)",
